@@ -1,0 +1,12 @@
+title: 我的博客
+subtitle: 记录、思考与探索
+description: 一个用来记录想法的小地方
+author: ch1seb2ger
+language: zh-CN
+timezone: Asia/Shanghai
+url: https://ch1seb2ger.github.io/pages-demo/
+root: /pages-demo/
+permalink: :year/:month/:day/:title/
+theme: next
+highlight:
+  enable: true
