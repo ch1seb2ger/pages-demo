@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+<title id="title">从数据到模型的示意图</title><desc id="desc">数据、模型和预测三个阶段。</desc>
+<rect width="960" height="460" rx="24" fill="#f5f7fa"/>
+<text x="480" y="90" text-anchor="middle" fill="#293244" font-family="Arial, sans-serif" font-size="32">From data to prediction</text>
+<g font-family="Arial, sans-serif" font-size="25" text-anchor="middle">
+<rect x="65" y="160" width="220" height="120" rx="14" fill="#fff" stroke="#a5b7d0" stroke-width="2"/><text x="175" y="230" fill="#34435b">Data</text>
+<rect x="370" y="160" width="220" height="120" rx="14" fill="#fff" stroke="#a5b7d0" stroke-width="2"/><text x="480" y="230" fill="#34435b">Model</text>
+<rect x="675" y="160" width="220" height="120" rx="14" fill="#fff" stroke="#a5b7d0" stroke-width="2"/><text x="785" y="230" fill="#34435b">Prediction</text>
+</g><path d="M300 220h55m-14-10 14 10-14 10M605 220h55m-14-10 14 10-14 10" fill="none" stroke="#657a97" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="370" text-anchor="middle" fill="#708096" font-family="Arial, sans-serif" font-size="20">A simple example for the blog</text></svg>
