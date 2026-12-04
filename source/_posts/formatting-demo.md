@@ -39,7 +39,7 @@ print(prediction)
 
 下面这张示意图展示数据经过模型得到预测的过程：
 
-![数据、模型与预测的示意图](/pages-demo/images/data-to-prediction.svg)
+![数据、模型与预测的示意图](/images/data-to-prediction.svg)
 
 *图：从输入数据到模型预测。*
 
