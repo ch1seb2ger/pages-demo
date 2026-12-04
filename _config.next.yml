@@ -2,3 +2,8 @@ scheme: Muse
 menu:
   home: / || fa fa-home
   archives: /archives/ || fa fa-archive
+
+math:
+  every_page: true
+  mathjax:
+    enable: true
